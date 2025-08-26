@@ -1,0 +1,6 @@
+- FastAPI backend
+- API base: `/api/v1`
+- Swagger: `/docs`
+- ReDoc: `/redoc`
+- OpenAPI JSON: `/openapi.json`
+- Run: `python -m uvicorn main:app --reload --port 8001`
